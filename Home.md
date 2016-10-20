@@ -14,3 +14,4 @@
 ###Coding Conventions (for test development)
 * Space before and after operators.
 * Same-line braces.
+* Comments should be included for each class method and each block of code (if-statements, loops, etc.).
