@@ -14,7 +14,7 @@ This project aims to properly test a provided class of Java programs that cache 
 _Deadline: October 13th, 2016_
 > Create test suite.
 
-_Deadline: October 13th, 2016_
+_Deadline: October 20th, 2016_
 
 
 ###Coding Conventions (for test development)
