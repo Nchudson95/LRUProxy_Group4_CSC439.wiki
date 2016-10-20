@@ -11,6 +11,6 @@
 ###Timeline
 ...
 
-###Coding Conventions
+###Coding Conventions (for test development)
 * Space before and after operators.
 * Same-line braces.
