@@ -1,12 +1,12 @@
+###Project Summary
+This project aims to properly test a provided class of Java programs that cache websites...
+
 ###Team Roles
 * Hensley, Lauren: **Lead Developer**
 * Hudson, Nathaniel: **Team Leader**
 * Jenson, Shane: **Build Manager**
 * Schwegman, Katie: **Configuration Manager**
 * Owens, Kirby: **Lead Tester**
-
-###Project Summary
-This project aims to properly test...
 
 ###Timeline
 > Write test classes for each Java class in the software project.
