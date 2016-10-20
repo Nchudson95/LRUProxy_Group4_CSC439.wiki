@@ -11,13 +11,13 @@ This project aims to properly test a provided class of Java programs that cache 
 ###Timeline
 > Perform Fagan Inspection on software project.
 
-_Deadline: October 4th, 2016_
+**Deadline:** _October 4th, 2016_
 > Write test classes for each Java class in the software project.
 
-_Deadline: October 13th, 2016_
+**Deadline:** _October 13th, 2016_
 > Create test suite.
 
-_Deadline: October 20th, 2016_
+**Deadline:** _October 20th, 2016_
 
 
 ###Coding Conventions (for test development)
