@@ -11,3 +11,6 @@
 ###Timeline
 ...
 
+###Coding Conventions
+* Space before and after operators.
+* Same-line braces.
