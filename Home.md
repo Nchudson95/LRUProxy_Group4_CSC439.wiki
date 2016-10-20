@@ -12,6 +12,10 @@ This project aims to properly test a provided class of Java programs that cache 
 > Write test classes for each Java class in the software project.
 
 _Deadline: October 13th, 2016_
+> Create test suite.
+
+_Deadline: October 13th, 2016_
+
 
 ###Coding Conventions (for test development)
 * Space before and after operators.
