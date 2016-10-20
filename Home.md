@@ -10,6 +10,7 @@
 
 ###Timeline
 > Write test classes for each Java class in the software project.
+
 Deadline: October 13th, 2016
 
 ###Coding Conventions (for test development)
