@@ -6,7 +6,7 @@
 * Owens, Kirby: **Lead Tester**
 
 ###Project Summary
-> This project aims to properly test...
+This project aims to properly test...
 
 ###Timeline
 > Write test classes for each Java class in the software project.
