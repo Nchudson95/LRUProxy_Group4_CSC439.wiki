@@ -9,6 +9,9 @@ This project aims to properly test a provided class of Java programs that cache 
 * Owens, Kirby: **Lead Tester**
 
 ###Timeline
+> Perform Fagan Inspection on software project.
+
+_Deadline: October 4th, 2016_
 > Write test classes for each Java class in the software project.
 
 _Deadline: October 13th, 2016_
